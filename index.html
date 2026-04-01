@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Welcome to my Weather App!</h1>
+
+      <div class="search-container">
+        <p>
+          See weather in
+          <span class="city-link" data-city="Perth">Perth</span>,
+          <span class="city-link" data-city="Sydney">Sydney</span>,
+          <span class="city-link" data-city="Moscow">Moscow</span>
+        </p>
+
+        <p>OR type your own city below</p>
+
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Type your city here..."
+        />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Fetching weather...</p>
+      </div>
+
+      <div class="result-container">
+        <h2 id="cityName"></h2>
+        <img id="weatherIcon" class="hidden" />
+
+        <p id="temperature"></p>
+        <p id="description"></p>
+        <p id="feelsLike"></p>
+        <p id="humidity"></p>
+        <p id="windSpeed"></p>
+        <p id="errorMessage"></p>
+      </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
